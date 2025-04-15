@@ -1,4 +1,5 @@
 - [Home](Home)
+- [Data Ingestion](Data-Ingestion)
 - [System Architecture](System-Architecture)
 - [Setup & Installation](Setup-&-Installation)
 - [Database Schema](Database-Schema)
