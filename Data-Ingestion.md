@@ -18,3 +18,5 @@ This project uses the [Expedia Hotel Recommendations dataset](https://www.kaggle
    ```
 
 This downloads the competition data to the `/data/raw` folder.
+
+> If you encounter `403 Client Error: Forbidden for url: https://www.kaggle.com/api/v1/competitions/data/download-all/expedia-hotel-recommendations`, accept the competition's terms and conditions first.
