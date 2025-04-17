@@ -1,5 +1,3 @@
-# 🧾 OpenRecSphere Feature Dictionary
-
 This document lists all features used in the OpenRecSphere project, including both raw fields from the Expedia dataset and engineered fields derived during exploratory analysis and preprocessing.
 
 ## 1. Raw Features (from [Expedia dataset description](https://www.kaggle.com/competitions/expedia-hotel-recommendations/data))
