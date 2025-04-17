@@ -2,35 +2,34 @@
 
 This document lists all features used in the OpenRecSphere project, including both raw fields from the Expedia dataset and engineered fields derived during exploratory analysis and preprocessing.
 
-## 1. Raw Features (from `train.csv`)
+## 1. Raw Features (from [Expedia dataset description](https://www.kaggle.com/competitions/expedia-hotel-recommendations/data))
 
-| Column | Description |
-|--------|-------------|
-| `date_time` | Timestamp of search action (UTC) |
-| `site_name` | ID of Expedia's point-of-sale website (e.g., .com, .co.uk) |
-| `posa_continent` | Continent ID associated with `site_name` |
-| `user_location_country` | Country ID of user location |
-| `user_location_region` | Region ID of user location |
-| `user_location_city` | City ID of user location |
-| `orig_destination_distance` | Distance between user and hotel (NaN if unknown) |
-| `user_id` | Unique user ID |
-| `is_mobile` | 1 if accessed via mobile, else 0 |
-| `is_package` | 1 if booking was part of a package (e.g. flight+hotel) |
-| `channel` | Marketing channel ID |
-| `srch_ci` | Check-in date |
-| `srch_co` | Check-out date |
-| `srch_adults_cnt` | Number of adults in booking |
-| `srch_children_cnt` | Number of children in booking |
-| `srch_rm_cnt` | Number of rooms requested |
-| `srch_destination_id` | Destination ID where search was performed |
-| `srch_destination_type_id` | Type of destination (e.g., city, resort) |
-| `hotel_continent` | Continent where hotel is located |
-| `hotel_country` | Country where hotel is located |
-| `hotel_market` | Market ID of hotel location |
-| `is_booking` | 1 if a booking occurred, 0 if only a click |
-| `cnt` | Count of similar events in session |
-| `hotel_cluster` | ID of hotel cluster (target label) |
-
+| Column name |	Description	Data | type |
+|-------------|------------------|------|
+| date_time |	Timestamp |	string |
+| site_name |	ID of the Expedia point of sale (i.e. Expedia.com, Expedia.co.uk, Expedia.co.jp, ...) |	int |
+| posa_continent |	ID of continent associated with site_name |	int |
+| user_location_country |	The ID of the country the customer is located |	int |
+| user_location_region |	The ID of the region the customer is located |	int |
+| user_location_city |	The ID of the city the customer is located |	int |
+| orig_destination_distance |	Physical distance between a hotel and a customer at the time of search. A null means the distance could not be calculated |	double |
+| user_id |	ID of user |	int |
+| is_mobile |	1 when a user connected from a mobile device, 0 otherwise |	tinyint |
+| is_package |	1 if the click/booking was generated as a part of a package (i.e. combined with a flight), 0 otherwise |	int |
+| channel |	ID of a marketing channel |	int |
+| srch_ci |	Checkin date	string |
+| srch_co |	Checkout date	string |
+| srch_adults_cnt |	The number of adults specified in the hotel room |	int |
+| srch_children_cnt |	The number of (extra occupancy) children specified in the hotel room |	int |
+| srch_rm_cnt |	The number of hotel rooms specified in the search |	int |
+| srch_destination_id |	ID of the destination where the hotel search was performed |	int |
+| srch_destination_type_id |	Type of destination |	int |
+| hotel_continent |	Hotel continent |	int |
+| hotel_country |	Hotel country |	int |
+| hotel_market |	Hotel market |	int |
+| is_booking |	1 if a booking, 0 if a click |	tinyint |
+| cnt |	Numer of similar events in the context of the same user session |	bigint |
+| hotel_cluster |	ID of a hotel cluster |	int |
 
 ## 2. Engineered Features
 
