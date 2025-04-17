@@ -5,6 +5,7 @@
 - [Database Schema](Database-Schema)
 - [Data Flow & Processing](Data-Flow-&-Processing)
   - [Trip Type Heuristics: Business vs Leisure Travel](Trip-Type-Heuristics%3A-Business-vs-Leisure-Travel)
+  - [OpenRecSphere Feature Dictionary](OpenRecSphere-Feature-Dictionary)
 - [Deployment](Deployment)
 - [Testing & Validation](Testing-&-Validation)
 - [Additional Resources](Additional-Resources)
